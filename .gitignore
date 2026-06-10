@@ -1,0 +1,10 @@
+.vs/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.sln
+*.pdb
+*.obj
+*.pch
