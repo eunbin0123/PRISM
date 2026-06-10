@@ -10,31 +10,7 @@
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
-*.avi filter=lfs diff=lfs merge=lfs -text
 *.dll filter=lfs diff=lfs merge=lfs -text
 *.exe filter=lfs diff=lfs merge=lfs -text
 *.pak filter=lfs diff=lfs merge=lfs -text
 *.lib filter=lfs diff=lfs merge=lfs -text
-
-
-
-# 빌드 결과물
-Binaries/
-Build/
-Intermediate/
-Saved/
-DerivedDataCache/
-
-# Visual Studio
-.vs/
-*.sln
-*.vcxproj
-*.vcxproj.filters
-
-# 자동생성 파일
-*.VC.db
-*.opensdf
-*.opendb
-
-# 에디터 임시파일
-*.tmp
